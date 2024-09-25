@@ -1,6 +1,33 @@
 site_name: UnrealDI
 docs_dir: Docs
+
+repo_url: https://github.com/druhasu/UnrealDI
+repo_name: UnrealDI on GitHub
+
 theme:
   name: material
+  features:
+    - navigation.top
+
 nav:
-  - Home: README.md
+  - Home: 'index.md'
+  - Getting started: 'GettingStarted.md'
+  - Container configuration: 'ContainerConfiguration.md'
+  - Requesting dependencies: 'RequestingDependencies.md'
+  - Inject on construction: 'InjectOnConstruction.md'
+  - Builtin services: 'BuiltinServices.md'
+  - Extension services: 'ExtensionServices.md'
+  - Blueprint support: 'BlueprintSupport.md'
+  - Service replication: 'ServiceReplication.md'
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - def_list

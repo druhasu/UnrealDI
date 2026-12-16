@@ -5,6 +5,8 @@ Dependency Injection container for Unreal Engine. Container will take care of ob
 
 This implementation works on top of UObjects and UInterfaces.
 
+Documentation is available here: https://druhasu.github.io/UnrealDI/
+
 ## Getting started
 First, you need to setup your container and register some types into it:
 ```cpp

@@ -14,11 +14,9 @@ nav:
   - Getting started: 'GettingStarted.md'
   - Container configuration: 'ContainerConfiguration.md'
   - Requesting dependencies: 'RequestingDependencies.md'
-  - Inject on construction: 'InjectOnConstruction.md'
   - Builtin services: 'BuiltinServices.md'
   - Extension services: 'ExtensionServices.md'
   - Blueprint support: 'BlueprintSupport.md'
-  - Service replication: 'ServiceReplication.md'
 
 markdown_extensions:
   - toc:
